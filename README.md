@@ -6,6 +6,7 @@
 
 ### 🍞 Bread Crumbs
 
+ * 🔍: Reviewed a pull request in  `openconfig/public` at 2026-11-30 11:55:07 -0800 PST
  * 🚢: Pushed some commits to `f-sommerauer/public` at 2026-11-26 16:28:36 -0800 PST
  * 😃: Commented on an issue in `openconfig/public` at 2026-11-26 16:28:39 -0800 PST
  * 🔍: Reviewed a pull request in  `openconfig/public` at 2026-11-23 11:27:46 -0800 PST
@@ -15,58 +16,57 @@
  * 😃: Commented on an issue in `openconfig/gribigo` at 2026-11-18 20:18:14 -0800 PST
  * ✍🏼: Created a pull request in `openconfig/gribigo` at 2026-11-18 13:09:51 -0800 PST
  * 🚢: Pushed some commits to `openconfig/models-ci` at 2026-11-11 09:23:28 -0800 PST
- * 🚢: Pushed some commits to `openconfig/models-ci` at 2026-11-11 08:57:46 -0800 PST
 
 ### 🕘 Recent Activity (Last 300 Events)
 
 #### Hourly Activity
 ```
  15 ┼                                 ╭─╮
- 14 ┤                                 │ │
- 13 ┤                                 │ ╰╮         ╭╮
- 12 ┤                                 │  │         │╰╮
+ 14 ┤                                 │ │          ╭╮
+ 13 ┤                                 │ ╰╮         │╰╮
+ 12 ┤                                 │  │         │ │
  11 ┤                                ╭╯  ╰╮        │ │
  10 ┤                                │    │       ╭╯ │
   9 ┤                                │    ╰╮      │  ╰╮
   8 ┤                                │     │      │   │
-  7 ┤                               ╭╯     ╰╮     │   │
-  6 ┤                               │       │    ╭╯   │
-  5 ┤                               │       ╰╮   │    ╰╮
+  7 ┤                               ╭╯     ╰╮    ╭╯   │
+  6 ┤                               │       │    │    ╰╮
+  5 ┤                               │       ╰╮   │     │
   4 ┤                               │        │   │     │    ╭╮
-  3 ┤                              ╭╯        ╰╮ ╭╯     │   ╭╯╰─╮         ╭╮
-  2 ┤                              │          ╰╮│      ╰╮ ╭╯   ╰╮      ╭─╯╰─╮
-  1 ┤                              │           ││       │╭╯     ╰──╮  ╭╯    ╰╮      ╭────────╮
-  0 ┼──────────────────────────────╯           ╰╯       ╰╯         ╰──╯      ╰──────╯        ╰──────────
+  3 ┤                              ╭╯        ╰╮ ╭╯     │   ╭╯╰╮
+  2 ┤                              │          ╰╮│      ╰╮ ╭╯  ╰╮        ╭─╮
+  1 ┤                              │           ││       │╭╯    ╰╮     ╭─╯ ╰──╮      ╭────────╮
+  0 ┼──────────────────────────────╯           ╰╯       ╰╯      ╰─────╯      ╰──────╯        ╰──────────
     +───────+───────+───────+───────+───────+───────+───────+───────+───────+───────+───────+───────+────
   00:00   02:00   04:00   06:00   08:00   10:00   12:00   14:00   16:00   18:00   20:00   22:00   00:00   
 
 						Commits by Hour of Day
 
 
-Since 2026-10-28 16:21:58 -0700 PDT, I'm most active between 08:00-08:59 - with 16 events in that hour.
+Since 2026-10-31 13:21:12 -0700 PDT, I'm most active between 08:00-08:59 - with 16 events in that hour.
 
 ```
 
 #### Weekly Activity
 ```
 Sunday     |  0
-Monday     | █████ 2
-Tuesday    | ███████████████████████████████████████████████ 16
-Wednesday  | ██████████████████████████████████████████████████ 17
-Thursday   | ███████████████████████ 8
-Friday     | █████ 2
-Saturday   | █████ 2
+Monday     | █████████ 3
+Tuesday    | ██████████████████████████████████████████████████ 16
+Wednesday  | ██████████████████████████████████████████████████ 16
+Thursday   | █████████████████████████ 8
+Friday     | ███ 1
+Saturday   | ██████ 2
 
 ```
 
 #### Activity Type Breakdown
 ```
-PullRequestReviewComment | ██████████████████████████████████████████████████ 19
-PullRequestReview    | ██████████████████████████████████ 13
-Push                 | ███████████████ 6
-IssueComment         | ██████████ 4
-PullRequest          | ███████ 3
-Create               | █████ 2
+PullRequestReviewComment | ██████████████████████████████████████████████████ 18
+PullRequestReview    | ██████████████████████████████████████ 14
+Push                 | ████████████████ 6
+IssueComment         | ███████████ 4
+PullRequest          | ████████ 3
+Create               | ██ 1
 
 ```
 
@@ -75,15 +75,14 @@ Create               | █████ 2
 openconfig/public                        | ████████████████████████████████████████ 31
 openconfig/models-ci                     | ██████████ 8
 openconfig/gribigo                       | ███████ 6
-openconfig/ygot                          | █ 1
 f-sommerauer/public                      | █ 1
 
 
-Since 2026-10-28 16:21:58 -0700 PDT, I've been most active in openconfig/public, with 31 events.
+Since 2026-10-31 13:21:12 -0700 PDT, I've been most active in openconfig/public, with 31 events.
 
 ```
 
 ---
 **[robshakir](mailto:robjs@google.com) is not an official Google product.**  
 
-Last Updated: 2026-11-30 00:04:39.853939885 -0800 PST
+Last Updated: 2026-11-30 13:19:38.315406887 -0800 PST
