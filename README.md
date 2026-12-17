@@ -74,9 +74,9 @@ Create               | █████ 1
 ```
 openconfig/public                        | ████████████████████████████████████████ 18
 openconfig/gribigo                       | ███████████████ 7
+openconfig/featureprofiles               | ██ 1
 openconfig/gnmi                          | ██ 1
 f-sommerauer/public                      | ██ 1
-openconfig/featureprofiles               | ██ 1
 
 
 Since 2026-11-18 13:09:51 -0800 PST, I've been most active in openconfig/public, with 18 events.
@@ -86,4 +86,4 @@ Since 2026-11-18 13:09:51 -0800 PST, I've been most active in openconfig/public,
 ---
 **[robshakir](mailto:robjs@google.com) is not an official Google product.**  
 
-Last Updated: 2026-12-17 08:31:01.988449413 -0800 PST
+Last Updated: 2026-12-17 12:46:12.758721601 -0800 PST
