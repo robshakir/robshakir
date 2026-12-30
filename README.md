@@ -61,8 +61,8 @@ Saturday   |  0
 
 #### Activity Type Breakdown
 ```
-PullRequestReviewComment | ██████████████████████████████████████████████████ 6
 IssueComment         | ██████████████████████████████████████████████████ 6
+PullRequestReviewComment | ██████████████████████████████████████████████████ 6
 PullRequestReview    | █████████████████████████████████████████ 5
 PullRequest          | ████████████████ 2
 Create               | ████████ 1
@@ -73,8 +73,8 @@ Create               | ████████ 1
 ```
 openconfig/public                        | ████████████████████████████████████████ 15
 openconfig/gribigo                       | ████████ 3
-openconfig/featureprofiles               | ██ 1
 openconfig/gnmi                          | ██ 1
+openconfig/featureprofiles               | ██ 1
 
 
 Since 2026-11-30 11:55:07 -0800 PST, I've been most active in openconfig/public, with 15 events.
@@ -84,4 +84,4 @@ Since 2026-11-30 11:55:07 -0800 PST, I've been most active in openconfig/public,
 ---
 **[robshakir](mailto:robjs@google.com) is not an official Google product.**  
 
-Last Updated: 2026-12-29 11:05:43.728027949 -0800 PST
+Last Updated: 2026-12-29 16:30:40.632378698 -0800 PST
